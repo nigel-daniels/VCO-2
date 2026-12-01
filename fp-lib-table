@@ -1,6 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "Voltage Ref Diode") (type "KiCad") (uri "${KIPRJMOD}/ul_LM336Z-2-5-LFT3/KiCADv6/footprints.pretty") (options "2.5") (descr "LM336Z"))
-	(lib (name "sub-miniture-SPDT") (type "KiCad") (uri "${KIPRJMOD}/sub-miniture-SPDT") (options "SW SPDT") (descr ""))
-	(lib (name "Rotary 6-Way SW") (type "KiCad") (uri "${KIPRJMOD}/RS1702A0A-HA1") (options "RS1702A0A-HA1") (descr ""))
-)

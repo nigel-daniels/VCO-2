@@ -1,6 +1,0 @@
-*-backups*
-*.lck
-.DS_Store
-.history/
-output/
-JLCPCB/
